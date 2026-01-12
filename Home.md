@@ -12,7 +12,6 @@ https://github.com/luanamihalachi/mead
 - [[Project Overview]]
 - [[Architecture]]
 - [[Services]]
-- [[Semantic Layer (Fuseki)]]
 - [[Frontend]]
 - [[Deliverables]]
 - [[Progress Log]]
